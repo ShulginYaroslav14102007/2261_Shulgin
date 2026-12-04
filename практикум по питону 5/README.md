@@ -1,6 +1,6 @@
 # Решения: Практикум Python, часть 5
 
-## 01
+## 1 задание
 
 
 ```python
@@ -16,7 +16,7 @@ for step in range(m):
 print(*a)
 ```
 
-## 02
+## 2 задание
 
 
 ```python
@@ -34,7 +34,7 @@ for p in pairs:
 print(*result)
 ```
 
-## 03
+## 3 задание
 
 
 ```python
@@ -54,7 +54,7 @@ for i in range(1, len(word)):
         break
 ```
 
-## 04
+## 4 задание
 
 
 
@@ -71,7 +71,7 @@ for j in range(m):
     print(" ".join(row))
 ```
 
-## 05
+## 5 задание
 
 
 ```python
